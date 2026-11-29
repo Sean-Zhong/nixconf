@@ -6,9 +6,8 @@
     piper
     libratbag
     steam-run
-    bolt-launcher
     wootility
-    vesktop
+    (discord.override { withVencord = true; })
     prismlauncher
   ];
 

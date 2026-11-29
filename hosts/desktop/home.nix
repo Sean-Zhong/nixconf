@@ -15,6 +15,7 @@
     ../../modules/home-manager/secrets.nix
     ../../modules/home-manager/desktop-services.nix
     ../../modules/home-manager/sensor-panel.nix
+    ../../modules/home-manager/gaming.nix
     ];
 
   home.username = "sean";
