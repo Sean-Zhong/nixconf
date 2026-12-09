@@ -18,26 +18,6 @@
         "type": "github"
       }
     },
-    "dagger": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796816034,
-        "narHash": "sha256-9L+Y9we3Vmw1QAdbqvfJanlYupPVf+hmBn0m++9ZZ/U=",
-        "owner": "dagger",
-        "repo": "nix",
-        "rev": "6a28134355a6aa069755a44655ba53368ae97fb6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "dagger",
-        "repo": "nix",
-        "type": "github"
-      }
-    },
     "elephant": {
       "inputs": {
         "nixpkgs": "nixpkgs_2",
@@ -215,7 +195,6 @@
     "root": {
       "inputs": {
         "catppuccin": "catppuccin",
-        "dagger": "dagger",
         "elephant": "elephant",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs_3",

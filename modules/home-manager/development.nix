@@ -11,7 +11,6 @@
         ripgrep
         binutils
         cookiecutter
-        inputs.dagger.packages.${system}.dagger
         pycharm
         tree
         openvpn3
