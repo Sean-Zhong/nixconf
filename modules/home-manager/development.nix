@@ -1,18 +1,18 @@
 { pkgs, pkgsUnstable, system, inputs, ... }:
 {
     home.packages = with pkgs; [
-        pkgsUnstable.jetbrains.idea
+        pkgsUnstable.intellij-idea
         sshfs
         openssh
         wezterm
         devpod
-        jetbrains.gateway
+        jetbrains-gateway
         go
         ripgrep
         binutils
         cookiecutter
         inputs.dagger.packages.${system}.dagger
-        jetbrains.pycharm
+        pycharm
         tree
         openvpn3
         jq
